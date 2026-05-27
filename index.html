@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Happy 23rd, Lira</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="noise" aria-hidden="true"></div>
+    <div class="scanlines" aria-hidden="true"></div>
+    <div class="smoke smoke-a" aria-hidden="true"></div>
+    <canvas id="sparkCanvas" aria-hidden="true"></canvas>
+    <div id="confettiLayer" class="confetti-layer" aria-hidden="true"></div>
+
+    <main class="poster" aria-label="Dark cyberpunk birthday poster">
+      <section class="hero-panel">
+        <div class="top-strip">
+          <span class="status-dot"></span>
+          <span>Birthday Threat Level: Unnecessary</span>
+          <span>Lira - June 5, 2003</span>
+        </div>
+
+        <div class="hero-grid">
+          <div class="copy-stack">
+            <p class="overline">Certified menace since June 5, 2003.</p>
+            <h1 class="glitch-title" data-text="Happy 23rd, Lira.">
+              Happy 23rd, Lira.
+            </h1>
+            <p class="subtitle flicker">
+              You survived another year of bad decisions, dumbass.
+            </p>
+          </div>
+
+          <button id="attitudeButton" class="rebel-card" type="button" aria-label="Trigger attitude alert">
+            <svg class="finger-graphic" viewBox="0 0 240 260" role="img" aria-label="Cartoon middle finger">
+              <defs>
+                <linearGradient id="metalRed" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#f5f7ff" />
+                  <stop offset="42%" stop-color="#aeb6c7" />
+                  <stop offset="70%" stop-color="#ff164d" />
+                  <stop offset="100%" stop-color="#10f4ff" />
+                </linearGradient>
+              </defs>
+              <path class="burst" d="M120 10 137 68 190 32 163 91 230 93 169 126 218 171 152 162 166 235 120 179 74 235 88 162 22 171 71 126 10 93 77 91 50 32 103 68Z" />
+              <g class="hand">
+                <path d="M98 137V39c0-18 11-28 24-28s24 10 24 28v97l11-25c6-14 18-20 30-15 12 5 17 18 11 32l-26 62c-10 24-28 38-54 38H92c-25 0-46-19-49-44l-8-66c-2-14 6-25 19-27 12-1 22 6 25 19l5 27h14Z" />
+                <path d="M74 139v-35c0-14 9-23 21-23h3v58H74Z" />
+                <path d="M146 138V91h5c13 0 22 9 22 23v24h-27Z" />
+              </g>
+              <path class="knuckle" d="M68 167h100M78 194h78" />
+            </svg>
+            <span class="rebel-label">Middle finger 4 U ATE LIRA.</span>
+          </button>
+        </div>
+
+        <div class="shards" aria-hidden="true"><span></span><span></span></div>
+      </section>
+
+      <section class="burn-list" aria-label="Birthday roast lines">
+        <article class="burn-card hot">
+          <span>01</span>
+          <h2>23 years of KAKUPALAN</h2>
+        </article>
+        <article class="burn-card">
+          <span>02</span>
+          <h2>Iconic for being bold.</h2>
+        </article>
+        <article class="burn-card">
+          <span>03</span>
+          <h2>Born to be WILD. #MY SISA.</h2>
+        </article>
+      </section>
+
+      <section class="terminal">
+        <div class="terminal-bar">
+          <span></span><span></span><span></span>
+          <strong>ATTITUDE-SCAN.EXE</strong>
+        </div>
+        <p id="terminalText"></p>
+      </section>
+
+      <section class="final-message">
+        <p>
+          Despite all the chaos, you're still one of the realest people I know.
+          Happy birthday, idiot.
+        </p>
+      </section>
+    </main>
+
+    <div id="popupDeck" class="popup-deck" aria-live="polite"></div>
+
+    <div class="controls">
+      <button id="musicToggle" class="icon-button" type="button" aria-label="Toggle background music vibe">
+        <span>♪</span>
+      </button>
+      <button id="chaosToggle" class="chaos-button" type="button">Mini Chaos</button>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
